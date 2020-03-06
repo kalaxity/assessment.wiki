@@ -1,4 +1,4 @@
-#results
+# results
 - '{userName}\'s strong point is voice.'
 - '{userName}\'s strong point is enthusiasm.'
 - '{userName}\'s strong point is passion.'
